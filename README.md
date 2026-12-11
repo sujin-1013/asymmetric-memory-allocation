@@ -33,7 +33,7 @@ Official score Ω (%) of BEATs-iter3 layer 12 on DCASE 2025 Task 2. Ω is the ha
 | Global asymmetric memory | | 25.8% | 64.1 | 59.5 |
 | **Asymmetric memory allocation (this repository)** | ✓ | **25.8%** | 62.8 | **61.4** |
 
-Comparisons with published systems, score-level calibration and local density normalization are in Table 1 and Section 5 of the paper.
+Comparisons with published systems, score-level calibration and local density normalization are in Table 7 and Section 5 of the paper.
 
 ## Installation & Usage
 
