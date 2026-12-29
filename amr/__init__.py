@@ -1,1 +1,1 @@
-"""Asymmetric memory retrieval for training-free first-shot anomalous sound detection."""
+"""Asymmetric memory allocation for training-free first-shot anomalous sound detection."""
