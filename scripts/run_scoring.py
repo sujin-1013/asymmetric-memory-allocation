@@ -32,6 +32,8 @@ def main() -> None:
     ap.add_argument("--splits", nargs="+", default=["dev", "eval"], choices=["dev", "eval"])
     ap.add_argument("--out", default="results")
     args = ap.parse_args()
+    if "eval" in args.splits and not args.eval_list:
+        ap.error("the eval split needs --eval-list (use --splits dev to score the development set only)")
 
     truth = load_eval_truth(Path(args.eval_list)) if args.eval_list else None
     out = Path(args.out)
