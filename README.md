@@ -3,7 +3,7 @@
 > **Asymmetric Memory Allocation for Storage-Efficient Training-Free First-Shot Anomalous Sound Detection**\
 > Sujin Choi, Sungjin Yang, Yongwoo Shin\
 > Korea Electronics Technology Institute (KETI) · *Sensors* **2027**, 27(1), 12\
-> [Paper](https://www.mdpi.com/1424-8220/27/1/12) · [PDF](https://www.mdpi.com/1424-8220/27/1/12/pdf) · [DOI](https://doi.org/10.3390/s0004749467) · [`paper/`](paper)
+> [Paper](https://www.mdpi.com/1424-8220/27/1/12) · [PDF](paper/sensors-27-00012-v2.pdf) · [DOI](https://doi.org/10.3390/s0004749467)
 
 [![Paper](https://img.shields.io/badge/Sensors-2027%2C%2027(1)%2C%2012-orange)](https://www.mdpi.com/1424-8220/27/1/12)
 [![Task](https://img.shields.io/badge/DCASE%202025-Task%202-4b8bbe)](https://dcase.community/challenge2025/task-first-shot-unsupervised-anomalous-sound-detection-for-machine-condition-monitoring)
