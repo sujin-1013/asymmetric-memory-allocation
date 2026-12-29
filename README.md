@@ -2,14 +2,15 @@
 
 > **Asymmetric Memory Allocation for Storage-Efficient Training-Free First-Shot Anomalous Sound Detection**\
 > Sujin Choi, Sungjin Yang, Yongwoo Shin\
-> Korea Electronics Technology Institute (KETI) · Under review at *Sensors*, 2026
+> Korea Electronics Technology Institute (KETI) · *Sensors* **2027**, 27(1), 12\
+> [Paper](https://www.mdpi.com/1424-8220/27/1/12) · [PDF](https://www.mdpi.com/1424-8220/27/1/12/pdf) · [DOI](https://doi.org/10.3390/s0004749467) · [`paper/`](paper)
 
-[![Status](https://img.shields.io/badge/Sensors-under%20review-orange)](#citation)
+[![Paper](https://img.shields.io/badge/Sensors-2027%2C%2027(1)%2C%2012-orange)](https://www.mdpi.com/1424-8220/27/1/12)
 [![Task](https://img.shields.io/badge/DCASE%202025-Task%202-4b8bbe)](https://dcase.community/challenge2025/task-first-shot-unsupervised-anomalous-sound-detection-for-machine-condition-monitoring)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](#installation--usage)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-Asymmetric memory allocation builds the nearest-neighbor memory of a frozen audio encoder from every target normal clip and a quarter of the source normal clips, selected by greedy farthest-point coreset selection. It needs no encoder updates, no anomaly labels and no test-time domain labels. With frozen BEATs features on the DCASE 2025 Task 2 evaluation set, it reaches an official score of **61.4%** against 56.7% for a global memory of all normal clips while storing 74.2% fewer feature values.
+Asymmetric memory allocation builds the nearest-neighbor memory of a frozen audio encoder from every target normal clip and a quarter of the source normal clips, selected by greedy farthest-point coreset selection. On a new machine type it needs no encoder updates, no anomaly labels and no test-time domain labels. Domain labels are used only for the normal clips at enrollment. With frozen BEATs features on the DCASE 2025 Task 2 evaluation set, it reaches an official score of **61.4%** against 56.7% for a global memory of all normal clips while storing 74.2% fewer feature values.
 
 <p align="center">
   <img src="assets/framework.png" width="700"/>
@@ -74,6 +75,7 @@ asymmetric-memory-allocation/
 │   └── run_scoring.py        # feature cache -> scores and metrics.json
 ├── beats/                    # Microsoft BEATs model code (MIT), unmodified
 ├── assets/framework.png      # overview figure (Figure 1 of the paper)
+├── paper/                    # published paper (Sensors 2027, 27(1), 12)
 ├── requirements.txt
 └── LICENSE
 ```
@@ -81,11 +83,15 @@ asymmetric-memory-allocation/
 ## Citation
 
 ```bibtex
-@misc{choi2026asymmetric,
-  title  = {Asymmetric Memory Allocation for Storage-Efficient Training-Free First-Shot Anomalous Sound Detection},
-  author = {Choi, Sujin and Yang, Sungjin and Shin, Yongwoo},
-  year   = {2026},
-  note   = {Under review at Sensors}
+@article{choi2027asymmetric,
+  title   = {Asymmetric Memory Allocation for Storage-Efficient Training-Free First-Shot Anomalous Sound Detection},
+  author  = {Choi, Sujin and Yang, Sungjin and Shin, Yongwoo},
+  journal = {Sensors},
+  year    = {2027},
+  volume  = {27},
+  number  = {1},
+  pages   = {12},
+  doi     = {10.3390/s0004749467}
 }
 ```
 
@@ -93,6 +99,6 @@ Please also cite the DCASE 2025 Task 2 description (Nishida et al.), ToyADMOS2 (
 
 ## License & contact
 
-Released under the [MIT License](LICENSE). `beats/` is the Microsoft BEATs implementation under its MIT license, from [microsoft/unilm](https://github.com/microsoft/unilm/tree/master/beats). The DCASE 2025 Task 2 data is not redistributed here. ToyADMOS2 is licensed CC BY 4.0 and MIMII DG CC BY-NC-SA 4.0.
+Released under the [MIT License](LICENSE). `beats/` is the Microsoft BEATs implementation under its own [MIT license](beats/LICENSE), from [microsoft/unilm](https://github.com/microsoft/unilm/tree/master/beats). The paper is open access under CC BY. The DCASE 2025 Task 2 data is not redistributed here. ToyADMOS2 is licensed CC BY 4.0 and MIMII DG CC BY-NC-SA 4.0.
 
 Sujin Choi — Korea Electronics Technology Institute (KETI) · [@sujin-1013](https://github.com/sujin-1013)
